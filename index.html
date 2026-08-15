@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock · Paper · Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+  <!-- scoreboard -->
+  <div class="score-panel">
+    <span class="score-label">⚔️ score</span>
+    <div class="score-values">
+      <div class="score-item win"><span>win</span><span class="num" id="scoreWin">0</span></div>
+      <div class="score-item lose"><span>lose</span><span class="num" id="scoreLose">0</span></div>
+      <div class="score-item draw"><span>draw</span><span class="num" id="scoreDraw">0</span></div>
+    </div>
+  </div>
+
+  <!-- result message -->
+  <div class="result-area">
+    <div class="round-result" id="resultMessage">▶ choose</div>
+  </div>
+  <!-- player vs computer -->
+  <div class="battle-arena">
+    <div class="choice-card" id="playerCard">
+      <span class="emoji-big" id="playerEmoji">🧑</span>
+      <div class="choice-label">you</div>
+      <div class="choice-name" id="playerChoiceName">—</div>
+    </div>
+    <div class="vs-divider">⚡</div>
+    <div class="choice-card" id="computerCard">
+      <span class="emoji-big" id="computerEmoji">🤖</span>
+      <div class="choice-label">computer</div>
+      <div class="choice-name" id="computerChoiceName">—</div>
+    </div>
+  </div>
+
+  <!-- action buttons -->
+  <div class="action-grid">
+    <button class="action-btn" data-move="rock">
+      <span class="emoji">🪨</span>
+      <span class="btn-label">Rock</span>
+    </button>
+    <button class="action-btn" data-move="paper">
+      <span class="emoji">📄</span>
+      <span class="btn-label">Paper</span>
+    </button>
+    <button class="action-btn" data-move="scissors">
+      <span class="emoji">✂️</span>
+      <span class="btn-label">Scissors</span>
+    </button>
+  </div>
+
+  <!-- reset -->
+  <div class="footer-actions">
+    <button class="reset-btn" id="resetGameBtn">↺ new game</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
